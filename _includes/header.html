@@ -1,16 +1,12 @@
-<header class="navigation" role="banner">
+<header class="navigation">
   <div class="navigation-wrapper">
-    <a href="javascript:void(0)" class="navigation-menu-button" id="js-mobile-menu">
-      <i class="fa fa-bars"></i>
-    </a>
-    <nav role="navigation">
-      <ul id="js-navigation-menu" class="navigation-menu show">
-      <li class="nav-link"><a href="{{ site.baseurl }}/" class="logo"><strong>主页</strong></a>
-      <li class="nav-link"><a href="https://Nirvana0929.github.io/cv"><strong>简历</strong></a>
-      <li class="nav-link"><a href="https://Nirvana0929.github.io/research"><strong>科研</strong></a>
-      <li class="nav-link"><a href="https://Nirvana0929.github.io/teaching"><strong>教学</strong></a>
-      <li class="nav-link"><a href="https://Nirvana0929.github.io/yanxitang"><strong>言蹊堂</strong></a>
-      <li class="nav-link"><a href="https://Nirvana0929.github.io/englishcv"><strong>ENGLISHVERSION</strong></a>
+    <nav aria-label="{% if page.lang == 'en' %}Main navigation{% else %}主导航{% endif %}">
+      <ul class="navigation-menu">
+        {% for item in site.navigation %}
+        <li class="nav-link">
+          <a href="{{ item.url | relative_url }}" lang="{% if item.url == '/englishcv/' %}en{% else %}zh-CN{% endif %}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.name }}</a>
+        </li>
+        {% endfor %}
       </ul>
     </nav>
   </div>
