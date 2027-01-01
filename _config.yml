@@ -1,45 +1,32 @@
-
-# Site settings
-# 站点名字，也就是html的title 会显示在浏览器标签上。
 title: 袁文豪
-#name: 
-# 站点副标题，会显示在首页上，可以不填。
-subtitle: 
-# 站点描述，可以不填
-description: 
+name: 袁文豪
+english_name: Wenhao Yuan
+lang: zh-CN
+tagline: Wenhao Yuan · 复旦大学管理学院
+description: 袁文豪的个人主页。复旦大学管理学院统计学硕博连读研究生，苏州大学数学与应用数学专业本科毕业。
+url: https://nirvana0929.github.io
+baseurl: ""
+email: "whyuan25@m.fudan.edu.cn"
+github_username: Nirvana0929
+photo: /Nirvana_Profile.jpg
+interests: 生成模型、算子学习、函数型数据分析
+interests_en: Generative models, operator learning, and functional data analysis
+bdon:
+  title: Barycentric DeepONet for Regression with Functional Predictors and Metric-Space-Valued Functional Responses
+  arxiv: "2612.07111"
+denoising_code: https://github.com/Nirvana0929/Image-Denoise
+fudan: https://www.fdsm.fudan.edu.cn/
+soochow: https://math.suda.edu.cn/
 
-# Sidebar settings
-#sidebar: true # 是否开启侧边栏.
+navigation:
+  - { name: 主页, url: / }
+  - { name: 简历, url: /cv/ }
+  - { name: 科研, url: /research/ }
+  - { name: 教学, url: /teaching/ }
+  - { name: English, url: /englishcv/ }
 
-# SNS settings 展示你的其他社交平台
-#RSS: false
-#github_username:    stamax360
-
-#baseurl: ""
-#url: "https://stamax360.github.io"
-#github_username:  stamax360
-#disqus_baseurl: "https://stamax360.github.io/"
-#disqus_shortname: https://stamax360.github.io
-#permalink: :title
-
-# Build settings
 markdown: kramdown
-paginate: 5
-paginate_path: "/page:num/"
-inter_post_navigation: true
-
-
-
-
-
-
-
-# External gems
-gems:
-  - jekyll-paginate
-  - jemoji
+plugins:
   - jekyll-seo-tag
 
-
-
-
+exclude: [Gemfile, Gemfile.lock, README.md, nirvana_profile, vendor]
