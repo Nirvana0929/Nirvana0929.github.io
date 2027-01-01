@@ -23,7 +23,6 @@ navigation:
   - { name: 简历, url: /cv/ }
   - { name: 科研, url: /research/ }
   - { name: 教学, url: /teaching/ }
-  - { name: 言蹊堂, url: /yanxitang/ }
   - { name: English, url: /englishcv/ }
 
 markdown: kramdown

@@ -12,7 +12,6 @@
 | `cv.html` | 教育背景、科研与教学经历、获奖情况及社会实践 |
 | `research.html` | 研究方向及项目 |
 | `teaching.html` | 课程助教经历 |
-| `yanxitang.html` | 代码和学习资源 |
 | `englishcv.html` | 英文项目介绍、教学与获奖情况 |
 
 修改研究方向时同步检查 `index.html` 和 `englishcv.html` 中的网页摘要。导航、页脚和样式分别位于 `_includes/header.html`、`_includes/footer.html` 和 `_sass/_layout.scss`。
